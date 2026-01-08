@@ -98,5 +98,17 @@ naixement_ruben = data(6,8,2007)
 
 print(naixement_ruben)
 
+class persona():
+    def __init__(self, nom, dat, tel):
+        self.nom = nom
+        self.dat = dat
+        self.tel = tel
 
+        if not isinstance(dat, data):
+            raise TypeError("Aixo no és una data")
+    def __str__(self):
+        return f"Nom: {self.nom}, Data: {self.dat}, Telèfon: {self.tel}"
+
+Ruben = persona("Ruben", naixement_ruben, 686046869)
+print(Ruben)
 
